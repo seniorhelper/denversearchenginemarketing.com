@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://denversearchenginemarketing.com/sitemap.xml
